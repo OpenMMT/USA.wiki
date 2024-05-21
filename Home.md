@@ -46,6 +46,7 @@ Join us in this exciting endeavor to build powerful tools for understanding and 
 
 To deepen your understanding of Modern Monetary Theory, check out the following resources:
 - [Modern Monetary Theory (Wikipedia)](https://en.wikipedia.org/wiki/Modern_monetary_theory)
+- [Deficit Owls (X)](https://twitter.com/DeficitOwls)
 - [Bill Mitchell](http://bilbo.economicoutlook.net/blog/)
 - [Stephanie Kelton](https://stephaniekelton.com/)
 - [Warren Mosler](http://moslereconomics.com/)
